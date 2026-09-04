@@ -5,3 +5,7 @@ xcuserdata/
 DerivedData/
 .swiftpm/
 *.app
+*.dmg
+*.zip
+config.bat
+node_modules
