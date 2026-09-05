@@ -7,3 +7,5 @@ DerivedData/
 *.app
 *.dmg
 *.zip
+config.bat
+node_modules
